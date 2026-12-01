@@ -209,7 +209,7 @@
   "terminal.integrated.inheritEnv": false,
   "terminal.integrated.sendKeybindingsToShell": true,
   "todo-tree.regex.regex": "(//+|#+|<!--|;|/*)\\s*($TAGS)",
-  "todo-tree.ripgrep.ripgrep": "/usr/bin/rg",
+  "todo-tree.ripgrep.ripgrep": "/usr/local/bin/rg",
   "window.confirmSaveUntitledWorkspace": false,
   "workbench.colorTheme": "Dark+",
   "workbench.editor.enablePreview": false,
